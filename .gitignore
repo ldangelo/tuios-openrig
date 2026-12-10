@@ -1,0 +1,11 @@
+# Lua
+*.lua
+# compiled artefacts
+*.so
+# editor swap files
+*~
+*.swp
+# node modules (if any)
+node_modules/
+# OS files
+.DS_Store
