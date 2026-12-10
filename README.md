@@ -46,6 +46,15 @@ The Lua plugin reads this file at load time, registers the actions with tuios vi
 
 ## Installation
 ```bash
+# install the plugin into tuios
+# from the plugin directory:
+#   (ensure you are in ~/Development/tuios-openrig)
+# run:
+#   tuios plugins install .
+```
+
+After installing, the plugin appears under **OpenRig Bridge** in the tuios command palette. Use the leader key (`Ctrl+Space`) then `o` followed by the action name (`list`, `attach`, `launch`, `kill`, `status`, `logs`).
+```bash
 # clone the repo (or add as a submodule to your dotfiles)
 git clone https://github.com/<your‑user>/tuios-openrig.git ~/Development/tuios-openrig
 # install into tuios
@@ -60,3 +69,4 @@ tuios plugins install ~/Development/tuios-openrig/plugin.lua
 
 ## License
 MIT – see LICENSE file.
+\n## Demo

@@ -1,0 +1,48 @@
+api = 1
+id = "ldangelo.tuios-openrig"
+name = "OpenRig Bridge"
+version = "0.1.0"
+description = "Integrates OpenRig commands into tuios"
+
+# Define processes (actions) shown in tuios command palette
+[[process]]
+id = "list"
+run = "pane"
+title = "List rigs"
+placement = "popup"
+command = ["./list.sh"]
+
+[[process]]
+id = "attach"
+run = "pane"
+title = "Attach seat"
+placement = "popup"
+command = ["./attach.sh"]
+
+[[process]]
+id = "launch"
+run = "pane"
+title = "Launch seat"
+placement = "popup"
+command = ["./launch.sh"]
+
+[[process]]
+id = "kill"
+run = "pane"
+title = "Kill seat"
+placement = "popup"
+command = ["./kill.sh"]
+
+[[process]]
+id = "status"
+run = "pane"
+title = "Seat status"
+placement = "popup"
+command = ["./status.sh"]
+
+[[process]]
+id = "logs"
+run = "pane"
+title = "Seat logs"
+placement = "popup"
+command = ["./logs.sh"]

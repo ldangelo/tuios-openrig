@@ -5,11 +5,11 @@
   "version": "0.1.0",
   "description": "Bridge OpenRig seat management into tuios",
   "actions": [
-    {"id":"list","command":"openrig ws list","key":"Ctrl+Space>o"},
-    {"id":"attach","command":"openrig ws attach %sid%","key":"Ctrl+Space>o a"},
-    {"id":"launch","command":"openrig agent launch %agent% %args%","key":"Ctrl+Space>o l"},
-    {"id":"kill","command":"openrig ws kill %sid%","key":"Ctrl+Space>o k"},
-    {"id":"status","command":"openrig ws status %sid%","key":"Ctrl+Space>o s"},
-    {"id":"logs","command":"openrig ws logs %sid%","key":"Ctrl+Space>o n"}
+    {"id":"list","command":"rig status","key":"Ctrl+Space>o"},
+    {"id":"attach","command":"rig seat attach %sid%","key":"Ctrl+Space>o a"},
+    {"id":"launch","command":"rig seat launch %sid% %agent% %args%","key":"Ctrl+Space>o l"},
+    {"id":"kill","command":"rig seat stop %sid%","key":"Ctrl+Space>o k"},
+    {"id":"status","command":"rig seat status %sid%","key":"Ctrl+Space>o s"},
+    {"id":"logs","command":"rig seat history %sid%","key":"Ctrl+Space>o n"}
   ]
 }
