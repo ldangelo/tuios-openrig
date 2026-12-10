@@ -60,3 +60,4 @@ tuios plugins install ~/Development/tuios-openrig/plugin.lua
 
 ## License
 MIT – see LICENSE file.
+\n## Demo
